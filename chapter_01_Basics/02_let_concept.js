@@ -1,3 +1,3 @@
-let a = 110;
-console.log(a);
+let name = "tarann";
+console.log("hello "  +  name);
 
